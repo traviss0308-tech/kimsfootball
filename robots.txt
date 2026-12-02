@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://traviss0308-tech.github.io/kimsfootball/sitemap.xml
+Disallow: /kimsfootball/
