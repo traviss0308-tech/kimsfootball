@@ -539,6 +539,24 @@
     .hidden {
       display: none;
     }
+
+    /* Desktop: keep the banner from being cropped on wide screens */
+    @media (min-width: 720px) {
+      .hero-banner {
+        height: auto;
+        aspect-ratio: 1400 / 560;
+        max-height: 420px;
+        object-fit: contain;
+      }
+
+      .hero-profile {
+        margin-top: -40px;
+      }
+
+      .hero-actions {
+        margin-top: 6px;
+      }
+    }
   </style>
 </head>
 <body>
